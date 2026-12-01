@@ -109,32 +109,23 @@ The objective is to help businesses understand customer behaviour and develop ta
 **Standalone Repository:** [Customer Segmentation Analysis](https://github.com/Muhsina-Rinsha-TP/customer-segmentation-analysis)
 
 ---
-
 ### Task 3: Retail Sales Forecasting
 
 **Project Overview**
 
-This project focuses on retail sales forecasting by analysing historical sales data to identify trends, seasonal patterns and factors influencing retail sales.
+This project focuses on analysing historical retail sales data and forecasting future sales using statistical and machine learning techniques.
 
-The project involves exploratory data analysis, visualisation, forecasting and model comparison to understand retail sales patterns and predict future sales.
+The project uses the Walmart Store Sales Forecasting dataset to identify sales trends, seasonal patterns, holiday effects and the influence of external factors on retail performance.
 
 **Objectives**
 - Analyse historical retail sales data.
-- Identify overall sales trends and patterns.
-- Explore seasonal variations in sales.
-- Analyse the impact of holidays on retail sales.
-- Examine sales patterns across different store types and departments.
-- Investigate the influence of external factors on sales.
-- Compare forecasting models.
+- Identify weekly sales trends and seasonal patterns.
+- Examine the impact of holidays on sales.
+- Compare sales across different store types and departments.
+- Investigate external factors influencing sales.
+- Develop and compare forecasting models.
 - Evaluate actual sales against predicted sales.
 - Analyse feature importance and forecasting errors.
-
-**Dataset**
-- Dataset: Walmart Recruiting – Store Sales Forecasting (Kaggle)
-- Training data: `train.csv.zip`
-- Features data: `features.csv.zip`
-- Store information: `stores.csv`
-- Test predictions: `outputs/test_predictions.csv`
 
 **Technologies Used**
 - Python
@@ -142,29 +133,30 @@ The project involves exploratory data analysis, visualisation, forecasting and m
 - NumPy
 - Matplotlib
 - Seaborn
-- SciPy
 - Scikit-learn
 - Statsmodels
 - Jupyter Notebook
 
+**Machine Learning and Forecasting Models**
+- Ridge Regression
+- Random Forest
+- Holt-Winters Exponential Smoothing
+
 **Project Workflow**
 1. Data Loading and Inspection
 2. Data Preprocessing
-3. Exploratory Data Analysis (EDA)
-4. Total Sales Trend Analysis
+3. Exploratory Data Analysis
+4. Sales Trend Analysis
 5. Seasonality Analysis
 6. Holiday Effect Analysis
-7. Store Type and Size Analysis
+7. Store and Department Analysis
 8. External Factors Analysis
-9. Forecasting Model Comparison
-10. Actual vs Forecast Analysis
+9. Forecasting Model Development
+10. Model Comparison
 11. Feature Importance Analysis
 12. Error Analysis
 
-**Visualisations and Outputs**
-
-The project includes the following visualisations:
-
+**Visualisations**
 - Retail Sales Dashboard
 - Total Sales Trend
 - Seasonality Analysis
@@ -177,16 +169,16 @@ The project includes the following visualisations:
 - Feature Importance
 - Error Analysis
 
-**Key Results**
-- Random Forest was the best model for one-week-ahead forecasting (MAE 1,294).
-- It improved MAE by 19.5% over the "same as last week" baseline.
-- Compared Random Forest, Gradient Boosting and Ridge Regression against baseline methods.
-- Compared total weekly sales forecasts with Holt-Winters, which forecasts over a longer horizon.
-- The test period (May to October 2012) does not include Thanksgiving or Christmas.
+**Standalone Project Repository**
+
+The complete project documentation, notebook, datasets and analysis outputs are available in the dedicated repository:
+
+https://github.com/Muhsina-Rinsha-TP/retail-sales-forecasting
+
 
 **Project Files:** [Task 3 – Retail Sales Forecasting](./Task-3-Retail-Sales-Forecasting/)
 
-**Standalone Repository:** [Retail Sales Forecasting](https://github.com/Muhsina-Rinsha-TP/retail-sales-forecasting)
+
 
 ---
 
